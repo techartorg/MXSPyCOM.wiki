@@ -1,0 +1,9 @@
+Here is a list of popular code editors with instructions on how to configure them to use MXSPyCOM.
+* Eclipse
+* Notepad++
+* Sublime
+* PyCharm
+* UltraEdit
+* Visual Studio
+* Visual Studio Code
+* Wing
