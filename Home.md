@@ -4,5 +4,5 @@ MXSPyCOM is a C# based Utility that manages the execution of scripts inside of A
 
 MXSPyCOM is a replacement for the original MXSCOM, written by Simon Felton. It offers the same functionality as MXSCOM but can run on modern versions of Windows. It also supports editing of Python files and having them execute in versions of 3ds Max, starting with 3ds Max 2015, that support Python scripts.
 
-Installation Instructions
+[Installation Instructions](https://github.com/JeffHanna/MXSPyCOM/wiki/Installing-MXSPyCOM)
 Configuring Editors to Use MXSPyCOM
