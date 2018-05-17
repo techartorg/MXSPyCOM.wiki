@@ -6,4 +6,4 @@ MXSPyCOM is a replacement for the original MXSCOM, written by Simon Felton. It o
 
 [Installation Instructions](https://github.com/JeffHanna/MXSPyCOM/wiki/Installing-MXSPyCOM)
 
-Configuring Editors to Use MXSPyCOM
+[Configuring Editors to Use MXSPyCOM](https://github.com/JeffHanna/MXSPyCOM/wiki/Configuring-Editors-to-Use-MXSPyCOM)
