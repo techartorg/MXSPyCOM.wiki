@@ -4,6 +4,6 @@ Here is a list of popular code editors with instructions on how to configure the
 * Sublime
 * PyCharm
 * UltraEdit
-* Visual Studio
+* [Visual Studio](https://github.com/JeffHanna/MXSPyCOM/wiki/Visual-Studio)
 * Visual Studio Code
 * Wing
