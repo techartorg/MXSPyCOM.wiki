@@ -3,7 +3,7 @@ Here is a list of popular code editors with instructions on how to configure the
 * Notepad++
 * Sublime
 * PyCharm
-* UltraEdit
+* [UltraEdit](https://github.com/JeffHanna/MXSPyCOM/wiki/UltraEdit)
 * [Visual Studio](https://github.com/JeffHanna/MXSPyCOM/wiki/Visual-Studio)
 * Visual Studio Code
 * Wing
