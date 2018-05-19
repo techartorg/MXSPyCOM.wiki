@@ -3,15 +3,31 @@ Configuring Visual Studio Code to execute scripts inside of 3ds Max can be achie
 ## External Tool
 In order to configure MXSPyCOM as an external tool in Visual Studio Code the 3rd party **External Tool** extension must first be installed. That extension can be found here: [External Tools](https://marketplace.visualstudio.com/items?itemName=lihui.vs-external-tools)
 Once the External Tools extension is installed open the Visual Studio Code settings file and add the following JSON snippet to the User Settings:
-{
-    "vs-external-tools.externalCommand1.command": "C:\\Program Files\\MXSPyCOM\\MXSPyCOM.exe",
-    "vs-external-tools.externalCommand1.args": ["-s", "$(ItemPath)"]
-}
+
+    {
+        "vs-external-tools.externalCommand1.command": "C:/Program Files/MXSPyCOM/MXSPyCOM.exe",
+        "vs-external-tools.externalCommand1.args": ["-s", "$(ItemPath)"]
+    }
 
 Executing of the currently loaded file in 3ds Max is now accomplished by opening Visual Studio Code's Command Palette and entering the command **External Command 1**
 
 
 ## Task
-Tasks can only be configured in a workspace folder. With a workspace loaded active the **Tasks\Configure tasks...** menu command
+Tasks can only be configured in a workspace folder. With a workspace loaded active the **Tasks\Configure tasks...** menu command and then click on the **Crate tasks.json file from template" option that appears. From the next list of selections click on the **Others - Example to run an external command** option. In the tasks.json file that is created replace the sample JSON data with the following:
 
+    {
+        "version": "1.0.0",
+        "command": "C:/Program Files/MXSPyCOM/MXSPyCOM.exe",
+        "isShellCommand": false,
+        "args": ["-s"],
+        "showOutput": "always",
+        "tasks": [
+            {
+                "taskName": "Execute Script in 3ds Max",
+                "args": ["${file}"],
+                "suppressTaskName": true
+            }
+        ]
+    }
 
+The command is now available from the **Tasks\Run Task** menu command.
