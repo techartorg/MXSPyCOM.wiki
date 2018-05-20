@@ -3,7 +3,7 @@ Here is a list of popular code editors with instructions on how to configure the
 * Eclipse
 * [Notepad++](https://github.com/JeffHanna/MXSPyCOM/wiki/Notepad-PlusPlus)
 * [Sublime Text](https://github.com/JeffHanna/MXSPyCOM/wiki/Sublime-Text)
-* PyCharm
+* [PyCharm](https://github.com/JeffHanna/MXSPyCOM/wiki/PyCharm)
 * [UltraEdit](https://github.com/JeffHanna/MXSPyCOM/wiki/UltraEdit)
 * [Visual Studio](https://github.com/JeffHanna/MXSPyCOM/wiki/Visual-Studio)
 * [Visual Studio Code](https://github.com/JeffHanna/MXSPyCOM/wiki/Visual-Studio-Code)
