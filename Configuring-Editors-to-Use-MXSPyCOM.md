@@ -1,6 +1,6 @@
 Here is a list of popular code editors with instructions on how to configure them to use MXSPyCOM.
 * Eclipse
-* [Notepad++](https://github.com/JeffHanna/MXSPyCOM/wiki/Notepad--)
+* [Notepad++](https://github.com/JeffHanna/MXSPyCOM/wiki/Notepad-PlusPlus)
 * [Sublime Text](https://github.com/JeffHanna/MXSPyCOM/wiki/Sublime-Text)
 * PyCharm
 * [UltraEdit](https://github.com/JeffHanna/MXSPyCOM/wiki/UltraEdit)
