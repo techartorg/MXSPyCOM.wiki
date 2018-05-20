@@ -1,4 +1,4 @@
-To add a command to Notepad++ Active the **Run\Run** menu command
+To add a command to Notepad++ activate the **Run\Run** menu command
 
 ![](https://github.com/JeffHanna/MXSPyCOM/blob/master/images/notepad%2B%2B_menu_pre.png)
 
