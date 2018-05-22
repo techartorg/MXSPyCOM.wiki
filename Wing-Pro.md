@@ -35,5 +35,5 @@ def execute_script_in_3ds_max():\
             subprocess.Popen([mxspycom_filepath, "-s", filepath])
 ***
 
-
+More information on scripting and extending Wing Pro can be found [here](https://wingware.com/doc/scripting/index).
 
