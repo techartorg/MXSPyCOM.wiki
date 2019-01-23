@@ -13,21 +13,34 @@ Executing of the currently loaded file in 3ds Max is now accomplished by opening
 
 
 ## Task
-Tasks can only be configured in a workspace folder. With a workspace loaded active the **Tasks\Configure tasks...** menu command and then click on the **Create tasks.json file from template** option that appears. From the next list of selections click on the **Others - Example to run an external command** option. In the tasks.json file that is created replace the sample JSON data with the following:
+Tasks can only be configured in a workspace folder. With a workspace loaded active the **Tasks\Configure tasks...** menu command and then click on the **Create tasks.json file from template** option that appears. From the next list of selections click on the **Others - Example to run an external command** option. In the tasks.json file that is created replace the sample JSON data with the following - ensuring that the path in the "command" entry is either an absolute or relative path to where MXSPyCOM.exe is located.
 
-    {
-        "version": "0.1.0",
-        "command": "C:/Program Files/MXSPyCOM/MXSPyCOM.exe",
-        "isShellCommand": false,
-        "args": ["-s"],
-        "showOutput": "always",
-        "tasks": [
-            {
-                "taskName": "Execute Script in 3ds Max",
-                "args": ["${file}"],
-                "suppressTaskName": true
-            }
-        ]
-    }
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Execute Script in 3ds Max",
+            "type": "shell",
+            "command": "./tools/MXSPyCOM.exe",
+            "args": [
+                "-s",
+                "${file}"
+            ],
+            "presentation": {
+                "echo": false,
+                "reveal": "never",
+                "focus": false,
+                "panel": "dedicated"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
 
 The command is now available from the **Tasks\Run Task** menu command.
