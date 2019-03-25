@@ -8,7 +8,7 @@ In the **Settings** dialog click the green + button to add a new command. The **
 
 In the **Name** box enter a name for the tool
 In the **Program** box either use the **...** button to browse to MXSPyCOM.exe or enter the full path to the program. e.g. _C:\Program Files\MXSPyCOM\MXSPyCOM.exe_
-In the **Arguments** box enter either **-s** or **-f**, a space, and then the PyCharm variable for the currently loaded file, **$FilePath$**, e.g. _-s $FilePath$_.
+In the **Arguments** box enter either **-s** or **-f**, a space, and then the PyCharm variable for the currently loaded file, **$FilePath$** enclosed in double quotes, e.g. _-s "$FilePath$"_.
 Click the **OK** button to close the **Create Tool** dialog.
 Click the **OK button to close the **Settings** dialog.
 
