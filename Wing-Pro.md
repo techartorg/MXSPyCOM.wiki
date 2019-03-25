@@ -11,7 +11,7 @@ Wing handles external tools by way of creating custom Python scripts that intera
 ![](https://github.com/JeffHanna/MXSPyCOM/blob/master/images/wing_prefs_dialog_command_create.png)
 
 _Note: Wing will automatically change any _ characters in the function name to - characters. e.g. execute_script_in_3ds_max -> execute-script-in-3ds-max.\
-Wing will autocomplete the command name using the list of commands that were registered when it was started._\
+Wing will autocomplete the command name using the list of commands that were registered when it was started._
 * Click the **OK** button to dismiss the **New Value** dialog
 * The new command should be visible in the list of commands in the **Preferences** dialog\
 ![](https://github.com/JeffHanna/MXSPyCOM/blob/master/images/wing_prefs_dialog_post.png)
