@@ -10,6 +10,7 @@ In this dialog:
 * Click **Insert** to create a new user tool.
 * In the **Menu item name** box type a name for the tool. In this example "Execute Script in 3ds Max" was used as a name.
 * In the **Command line** box type the full path to where MXSPyCOM.exe was stored on your hard drive, a space, either _-f_ or _-s_ (depending on whether you want MXSPyCOM to suppress error dialogs in 3ds Max), a space, and then the UltraEdit variable name for the currently active file, which is %f, enclosed in double quote characters. 
+e.g. _C:\Program Files\MXSPyCOM\MXSPyCOM.exe -f "%f"_.
 * Click the **Options** tab. Ensure the **Program Type** is set to **DOS Program** and that the **Save active file** checkbox is checked.
 
 ![](https://github.com/JeffHanna/MXSPyCOM/blob/master/images/ue_configure_tools_dialog_options_tab.png?raw=true)
