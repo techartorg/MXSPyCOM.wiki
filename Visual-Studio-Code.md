@@ -20,26 +20,22 @@ Tasks can only be configured in a workspace folder. With a workspace loaded acti
         // for the documentation about the tasks.json format
         "version": "2.0.0",
         "tasks": [
-            {
-                "label": "Execute Script in 3ds Max",
-                "type": "shell",
-                "command": "./tools/MXSPyCOM.exe",
-                "args": [
-                    "-s",
-                    "${file}"
-                ],
-                "presentation": {
-                    "echo": false,
-                    "reveal": "never",
-                    "focus": false,
-                    "panel": "dedicated"
-                },
-                "group": {
-                    "kind": "build",
-                    "isDefault": true
-                },
-                "problemMatcher": []
-            }
+           {
+              "label": "Execute Script in 3ds Max",
+              "type": "process",
+              "command": "C:\\Program Files\\MXSPyCOM\\MXSPyCOM.exe",
+              "args": [
+                 "-s",
+                 "${file}"
+              ],
+              "presentation": {
+                 "echo": false,
+                 "reveal": "never",
+                 "focus": false,
+                 "panel": "dedicated"
+              },
+              "problemMatcher": [],
+           }
         ]
     }
 
